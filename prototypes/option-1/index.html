@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cornerstone Institute of Canada - Defending Religious Freedom</title>
+    <meta name="description" content="The Cornerstone Institute equips the Canadian church to thrive in this age of persecution. Equipping Christians. Engaging officials. Educating the public.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Tailwind Custom Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'navy-primary': '#062133',
+                        'navy-deep': '#00202e',
+                        'red-accent': '#d40000',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans">
+    
+    <!-- Navigation Bar -->
+    <nav id="navbar" class="fixed top-0 w-full bg-white shadow-md z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center">
+                    <img src="../../assets/logos/horizontal-1.png" alt="Cornerstone Institute of Canada" class="h-12">
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-navy-primary hover:text-red-accent transition-colors duration-200 font-medium">About</a>
+                    <a href="#mission" class="text-navy-primary hover:text-red-accent transition-colors duration-200 font-medium">Mission</a>
+                    <a href="#support" class="text-navy-primary hover:text-red-accent transition-colors duration-200 font-medium">Support</a>
+                    <a href="#contact" class="text-navy-primary hover:text-red-accent transition-colors duration-200 font-medium">Contact</a>
+                    <a href="https://www.canadahelps.org/en/charities/cornerstone-institute-of-canada/" target="_blank" class="bg-red-accent text-white px-6 py-2 rounded-lg hover:bg-red-700 transition-colors duration-200 font-semibold">
+                        Donate Now
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden text-navy-primary focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pt-4 pb-2">
+                <a href="#about" class="block py-2 text-navy-primary hover:text-red-accent transition-colors">About</a>
+                <a href="#mission" class="block py-2 text-navy-primary hover:text-red-accent transition-colors">Mission</a>
+                <a href="#support" class="block py-2 text-navy-primary hover:text-red-accent transition-colors">Support</a>
+                <a href="#contact" class="block py-2 text-navy-primary hover:text-red-accent transition-colors">Contact</a>
+                <a href="https://www.canadahelps.org/en/charities/cornerstone-institute-of-canada/" target="_blank" class="block mt-4 bg-red-accent text-white px-6 py-2 rounded-lg text-center hover:bg-red-700 transition-colors font-semibold">
+                    Donate Now
+                </a>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 bg-gradient-to-br from-navy-primary to-navy-deep text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                Defending Religious Freedom in Canada
+            </h1>
+            <p class="text-2xl md:text-3xl mb-10 font-light">
+                Equipping Christians. Engaging Officials. Educating the Public.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#about" class="bg-red-accent text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-red-700 transition-colors duration-200">
+                    Learn More
+                </a>
+                <a href="https://www.canadahelps.org/en/charities/cornerstone-institute-of-canada/" target="_blank" class="bg-white text-navy-primary px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-100 transition-colors duration-200">
+                    Support Our Mission
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h2 class="text-4xl font-bold text-navy-primary mb-8 text-center">Why Should All Canadians Be Concerned?</h2>
+            
+            <div class="prose prose-lg max-w-none text-gray-700 space-y-6">
+                <p>
+                    You don't have to be religious to know that when governments violate the Charter rights of some Canadians, they can violate the rights of all Canadians. They may target the rights of Christians to practice their faith today and in doing so, establish a precedent to violate the rights of other Canadians, tomorrow.
+                </p>
+                
+                <p>
+                    Unfortunately, a disturbing trend has emerged in Canada's laws and political decisions. Canadian governments are forcing us to compromise our conscience or change our beliefs. This includes federal bans on Christian counseling, discrimination against Christian medical staff for being pro-life and internet censorship. This is also happening at the local level. For example, the provincial government in Quebec is currently seeking to ban religious expression, including public prayer of any religious group. These bans clearly violate our Charter rights.
+                </p>
+            </div>
+            
+            <div class="mt-12 bg-gray-50 p-8 rounded-lg border-l-4 border-red-accent">
+                <h3 class="text-2xl font-bold text-navy-primary mb-4">What is the Cornerstone Institute of Canada?</h3>
+                <p class="text-gray-700 text-lg leading-relaxed">
+                    The Cornerstone Institute equips the Canadian church to thrive in this age of persecution. We're distinct from other groups protecting religious freedoms because our strategies reflect the reality that persecution is already here. Whether it's bans on prayer, online censorship or the firing of Christians for their faith, the persecution is escalating. Without decisive action they will threaten our ability to live out our faith openly.
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Mission Section -->
+    <section id="mission" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <h2 class="text-4xl font-bold text-navy-primary mb-6 text-center">How Can the Church Thrive in an Age of Persecution?</h2>
+            
+            <p class="text-lg text-gray-700 text-center max-w-4xl mx-auto mb-16">
+                Because our opposition has become so entrenched in Canadian culture, the Institute will address root causes. Engaging political leaders is part of our mission, but our aim is to first work with believers to give them the tools and tactics to stand firm on our faith and participate in the conversation. This is what the church has always done in such times: when we know what we believe is still Good News, by the power of the Holy Spirit, we can stand strong.
+            </p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Strategy 1 -->
+                <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-red-accent rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-users text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-navy-primary mb-4">1. Equip Believers</h3>
+                    <p class="text-gray-700 mb-4">
+                        The first century church survived (and thrived in) persecution because they were fresh witnesses of His power, His resurrection and the incomparable love He modeled. Canadian Christians need to be grounded in these very same truths.
+                    </p>
+                    <p class="text-gray-700 mb-4">
+                        The Cornerstone Institute of Canada will empower Christians to respond publicly and confidently to issues like abortion, LGBTQ issues, euthanasia, and biblical reliability. We will start by creating a Christian civics course that explains a Christian theology for engaging the political world.
+                    </p>
+                    <p class="text-gray-700">
+                        Unlike other persecuted groups, Christians don't just speak for our self-interest but see civic engagement as an act of service for others. As our capacity expands, we will provide tools and resources to help Christians shape the public conversation. This will include a one-stop app that offers answers to the difficult questions that challenge Christians.
+                    </p>
+                </div>
+                
+                <!-- Strategy 2 -->
+                <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-red-accent rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-bullhorn text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-navy-primary mb-4">2. Educate the Public</h3>
+                    <p class="text-gray-700 mb-4">
+                        The inclusion of Christian voices in the public conversation is increasingly rare. This has a trickledown effect in living room and watercooler conversations where Christians are being left out of conversations.
+                    </p>
+                    <p class="text-gray-700 mb-4">
+                        Our approach merges top-down and bottom-up education by being a voice and empowering a voice for Christians in the media, prioritizing outreach to reporters and social media influencers. The most powerful tool, however, is what Christians used in Roman times: everyday conversations.
+                    </p>
+                    <p class="text-gray-700">
+                        We will focus on conversation training at local churches, understanding that we can't expect believers to talk to their political leaders if we don't know how to talk to our neighbours and friends. One key focus will be on the next generation. We need to instill confidence in young Christians to enter politics or law through youth events, social media and conversation training just for them.
+                    </p>
+                </div>
+                
+                <!-- Strategy 3 -->
+                <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-red-accent rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-landmark text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-navy-primary mb-4">3. Engage Political Leaders</h3>
+                    <p class="text-gray-700 mb-4">
+                        The Cornerstone Institute of Canada will coordinate with elected officials who share our values by giving them communications tools to help persuade the public of our views. We will connect local persecuted Christians to political leaders to enhance their effectiveness as they defend religious freedoms in the marketplace of ideas.
+                    </p>
+                    <p class="text-gray-700">
+                        We'll also engage the political fence-sitter, politicians and cabinet members, by demonstrating how a biblical worldview is foundational to Canadian flourishing. Many of the laws targeting churches exist simply because political elites in our country have never met thoughtful Christians who are able to engage them as winsome ambassadors for Christ (2 Corinthians 5:20).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Support Section -->
+    <section id="support" class="py-20 bg-navy-primary text-white">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h2 class="text-4xl font-bold mb-8 text-center">Support the Cornerstone Institute of Canada</h2>
+            
+            <div class="prose prose-lg max-w-none text-gray-100 space-y-6">
+                <p class="text-lg">
+                    If this vision resonates with you, become a partner of the Institute! Only God can heal a broken world, and we need a faithful team to consistently pray for us, remembering that Jesus warned certain things can only be removed through faithful prayer (Mark 9:29). God empowers us, His image-bearers, to advance His kingdom, even in the face of persecution.
+                </p>
+                
+                <p class="text-lg">
+                    To launch this vision, we are asking for monthly financial partners who can give regularly, even $20 a month. Partners get special access to resources and events. <strong class="text-red-accent">We are looking to raise $200,000 for our 2026 launch.</strong> If you personally registered for the Summit, you will be given a chance to register with the Institute.
+                </p>
+                
+                <p class="text-lg">
+                    The loss of Canadian's religious freedoms didn't happen overnight. Through changes in our culture, the significance of religious freedom has waned in the Canadian mind. Many are hostile towards believers who bring their values to the public arena. Because of this, we know it will take a persistent remnant to help the church thrive in this moment of history.
+                </p>
+                
+                <p class="text-lg">
+                    The good news is that the church has a legacy of thriving despite persecution. But what we learn from history is that persecution itself doesn't grow the church. It's what we choose to do despite the persecution that is a powerful witness God uses to grow the church. And what we choose to do now to prepare for persecution is what will safeguard the Canadian church for the next generation.
+                </p>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="https://www.canadahelps.org/en/charities/cornerstone-institute-of-canada/" target="_blank" class="inline-block bg-red-accent text-white px-12 py-4 rounded-lg text-xl font-bold hover:bg-red-700 transition-colors duration-200 shadow-lg">
+                    <i class="fas fa-heart mr-2"></i> Donate Now
+                </a>
+                <p class="mt-6 text-sm text-gray-300">The Cornerstone Institute is a registered charity.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-2xl">
+            <h2 class="text-4xl font-bold text-navy-primary mb-8 text-center">Contact Us</h2>
+            <p class="text-lg text-gray-700 text-center mb-12">
+                Have questions or want to learn more? Get in touch with us.
+            </p>
+            
+            <form id="contact-form" class="space-y-6">
+                <div>
+                    <label for="name" class="block text-navy-primary font-semibold mb-2">Name *</label>
+                    <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-accent">
+                </div>
+                
+                <div>
+                    <label for="email" class="block text-navy-primary font-semibold mb-2">Email *</label>
+                    <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-accent">
+                </div>
+                
+                <div>
+                    <label for="phone" class="block text-navy-primary font-semibold mb-2">Phone</label>
+                    <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-accent">
+                </div>
+                
+                <div>
+                    <label for="message" class="block text-navy-primary font-semibold mb-2">Message *</label>
+                    <textarea id="message" name="message" required rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-accent"></textarea>
+                </div>
+                
+                <button type="submit" class="w-full bg-navy-primary text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-navy-deep transition-colors duration-200">
+                    Send Message
+                </button>
+            </form>
+            
+            <div id="form-message" class="mt-6 text-center hidden"></div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-navy-deep text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-300">
+                &copy; 2026 Cornerstone Institute of Canada. All rights reserved.
+            </p>
+            <p class="text-gray-400 mt-2 text-sm">
+                Registered Canadian Charity
+            </p>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
