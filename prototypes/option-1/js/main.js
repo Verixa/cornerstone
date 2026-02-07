@@ -44,37 +44,55 @@ window.addEventListener('scroll', () => {
     lastScroll = currentScroll;
 });
 
-// Contact form handling (placeholder - needs backend integration)
+// Contact form AJAX submission
 const contactForm = document.getElementById('contact-form');
 const formMessage = document.getElementById('form-message');
 
-contactForm.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    
-    // Get form data
-    const formData = new FormData(contactForm);
-    const data = Object.fromEntries(formData);
-    
-    // Show loading state
-    const submitButton = contactForm.querySelector('button[type="submit"]');
-    const originalText = submitButton.textContent;
-    submitButton.textContent = 'Sending...';
-    submitButton.disabled = true;
-    
-    // TODO: Replace with actual form submission service (Formspree, Web3Forms, etc.)
-    // For now, just simulate success
-    setTimeout(() => {
-        formMessage.textContent = 'Thank you for your message! We will get back to you soon.';
-        formMessage.className = 'mt-6 text-center p-4 bg-green-100 text-green-700 rounded-lg';
-        formMessage.classList.remove('hidden');
+if (contactForm) {
+    contactForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
         
-        contactForm.reset();
-        submitButton.textContent = originalText;
-        submitButton.disabled = false;
+        const submitButton = contactForm.querySelector('button[type="submit"]');
+        const originalText = submitButton.textContent;
         
-        // Hide message after 5 seconds
-        setTimeout(() => {
-            formMessage.classList.add('hidden');
-        }, 5000);
-    }, 1000);
-});
+        // Show loading state
+        submitButton.textContent = 'Sending...';
+        submitButton.disabled = true;
+        
+        try {
+            const formData = new FormData(contactForm);
+            const response = await fetch(contactForm.action, {
+                method: 'POST',
+                body: formData,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            });
+            
+            if (response.ok) {
+                // Success
+                formMessage.textContent = 'Thank you for your message! We will get back to you soon.';
+                formMessage.className = 'mt-6 text-center p-4 bg-green-100 text-green-700 rounded-lg';
+                formMessage.classList.remove('hidden');
+                contactForm.reset();
+                
+                // Hide message after 5 seconds
+                setTimeout(() => {
+                    formMessage.classList.add('hidden');
+                }, 5000);
+            } else {
+                // Error from server
+                throw new Error('Form submission failed');
+            }
+        } catch (error) {
+            // Error handling
+            formMessage.textContent = 'Oops! There was a problem submitting your form. Please try again.';
+            formMessage.className = 'mt-6 text-center p-4 bg-red-100 text-red-700 rounded-lg';
+            formMessage.classList.remove('hidden');
+        } finally {
+            // Reset button
+            submitButton.textContent = originalText;
+            submitButton.disabled = false;
+        }
+    });
+}
