@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="{{html_lang}}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{page_title}}</title>
+    <meta name="description" content="{{meta_description}}">
+    <link rel="icon" href="/assets/favicon.ico" type="image/x-icon">
+
+    <!-- hreflang for SEO -->
+    <link rel="alternate" hreflang="en" href="https://cornerstoneinstitute.ca/">
+    <link rel="alternate" hreflang="fr" href="https://cornerstoneinstitute.ca/fr/">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2M961WRBJ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-B2M961WRBJ');
+    </script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="/css/styles.css">
+    
+    <!-- Tailwind Custom Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'navy-primary': '#062133',
+                        'navy-deep': '#00202e',
+                        'red-accent': '#d40000',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Form messages for JS -->
+    <script>
+        window.FORM_MESSAGES = {
+            success: "{{form_success}}",
+            error: "{{form_error}}",
+            sending: "{{form_sending}}"
+        };
+    </script>
+</head>
+<body class="font-sans">
+    
+    <!-- Navigation Bar -->
+    <nav id="navbar" class="fixed top-0 w-full bg-white shadow-md z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center">
+                    <img src="/assets/logos/horizontal-1.png" alt="Cornerstone Institute of Canada" class="h-12">
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-navy-primary hover:text-red-accent transition-colors duration-200 font-medium">{{nav_about}}</a>
+                    <a href="#mission" class="text-navy-primary hover:text-red-accent transition-colors duration-200 font-medium">{{nav_mission}}</a>
+                    <a href="#support" class="text-navy-primary hover:text-red-accent transition-colors duration-200 font-medium">{{nav_support}}</a>
+                    <a href="#contact" class="text-navy-primary hover:text-red-accent transition-colors duration-200 font-medium">{{nav_contact}}</a>
+                    <a href="{{lang_toggle_url}}" class="text-navy-primary hover:text-red-accent transition-colors duration-200 font-semibold border border-navy-primary px-3 py-1 rounded">{{lang_toggle_label}}</a>
+                    <a href="{{donate_url}}" target="_blank" class="bg-red-accent text-white px-6 py-2 rounded-lg hover:bg-red-700 transition-colors duration-200 font-semibold">
+                        {{nav_donate}}
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden text-navy-primary focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pt-4 pb-2">
+                <a href="#about" class="block py-2 text-navy-primary hover:text-red-accent transition-colors">{{nav_about}}</a>
+                <a href="#mission" class="block py-2 text-navy-primary hover:text-red-accent transition-colors">{{nav_mission}}</a>
+                <a href="#support" class="block py-2 text-navy-primary hover:text-red-accent transition-colors">{{nav_support}}</a>
+                <a href="#contact" class="block py-2 text-navy-primary hover:text-red-accent transition-colors">{{nav_contact}}</a>
+                <a href="{{lang_toggle_url}}" class="block py-2 text-navy-primary hover:text-red-accent transition-colors font-semibold">{{lang_toggle_label}}</a>
+                <a href="{{donate_url}}" target="_blank" class="block mt-4 bg-red-accent text-white px-6 py-2 rounded-lg text-center hover:bg-red-700 transition-colors font-semibold">
+                    {{nav_donate}}
+                </a>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 bg-gradient-to-br from-navy-primary to-navy-deep text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                {{hero_title}}
+            </h1>
+            <p class="text-2xl md:text-3xl mb-10 font-light">
+                {{hero_subtitle}}
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#about" class="bg-red-accent text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-red-700 transition-colors duration-200">
+                    {{hero_cta_learn}}
+                </a>
+                <a href="{{donate_url}}" target="_blank" class="bg-white text-navy-primary px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-100 transition-colors duration-200">
+                    {{hero_cta_support}}
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h2 class="text-4xl font-bold text-navy-primary mb-8 text-center">{{about_title}}</h2>
+            
+            <div class="prose prose-lg max-w-none text-gray-700 space-y-6">
+                <p>
+                    {{about_p1}}
+                </p>
+                
+                <p>
+                    {{about_p2}}
+                </p>
+            </div>
+            
+            <div class="mt-12 bg-gray-50 p-8 rounded-lg border-l-4 border-red-accent">
+                <h3 class="text-2xl font-bold text-navy-primary mb-4">{{about_box_title}}</h3>
+                <p class="text-gray-700 text-lg leading-relaxed">
+                    {{about_box_text}}
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Mission Section -->
+    <section id="mission" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <h2 class="text-4xl font-bold text-navy-primary mb-6 text-center">{{mission_title}}</h2>
+            
+            <p class="text-lg text-gray-700 text-center max-w-4xl mx-auto mb-16">
+                {{mission_intro}}
+            </p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Strategy 1 -->
+                <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <img src="/assets/images/events.avif" alt="{{mission_card1_img_alt}}" class="w-full h-48 object-cover rounded-lg mb-6">
+                    <h3 class="text-2xl font-bold text-navy-primary mb-4">{{mission_card1_title}}</h3>
+                    <p class="text-gray-700 mb-4">
+                        {{mission_card1_p1}}
+                    </p>
+                    <p class="text-gray-700 mb-4">
+                        {{mission_card1_p2}}
+                    </p>
+                    <p class="text-gray-700">
+                        {{mission_card1_p3}}
+                    </p>
+                </div>
+                
+                <!-- Strategy 2 -->
+                <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <img src="/assets/images/1Conference_Ruba.webp" alt="{{mission_card2_img_alt}}" class="w-full h-48 object-cover rounded-lg mb-6">
+                    <h3 class="text-2xl font-bold text-navy-primary mb-4">{{mission_card2_title}}</h3>
+                    <p class="text-gray-700 mb-4">
+                        {{mission_card2_p1}}
+                    </p>
+                    <p class="text-gray-700 mb-4">
+                        {{mission_card2_p2}}
+                    </p>
+                    <p class="text-gray-700">
+                        {{mission_card2_p3}}
+                    </p>
+                </div>
+                
+                <!-- Strategy 3 -->
+                <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <img src="/assets/images/canada-ottawa-parliament-architecture-buildings-6ca891-1024.webp" alt="{{mission_card3_img_alt}}" class="w-full h-48 object-cover rounded-lg mb-6">
+                    <h3 class="text-2xl font-bold text-navy-primary mb-4">{{mission_card3_title}}</h3>
+                    <p class="text-gray-700 mb-4">
+                        {{mission_card3_p1}}
+                    </p>
+                    <p class="text-gray-700">
+                        {{mission_card3_p2}}
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Support Section -->
+    <section id="support" class="py-20 bg-navy-primary text-white">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h2 class="text-4xl font-bold mb-8 text-center">{{support_title}}</h2>
+            
+            <div class="prose prose-lg max-w-none text-gray-100 space-y-6">
+                <p class="text-lg">
+                    {{support_p1}}
+                </p>
+                
+                <p class="text-lg">
+                    {{support_p2_html}}
+                </p>
+                
+                <p class="text-lg">
+                    {{support_p3}}
+                </p>
+                
+                <p class="text-lg">
+                    {{support_p4}}
+                </p>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="{{donate_url}}" target="_blank" class="inline-block bg-red-accent text-white px-12 py-4 rounded-lg text-xl font-bold hover:bg-red-700 transition-colors duration-200 shadow-lg">
+                    <i class="fas fa-heart mr-2"></i> {{support_donate}}
+                </a>
+                <p class="mt-6 text-sm text-gray-300">{{support_charity_note}}</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-2xl">
+            <h2 class="text-4xl font-bold text-navy-primary mb-8 text-center">{{contact_title}}</h2>
+            <p class="text-lg text-gray-700 text-center mb-12">
+                {{contact_intro}}
+            </p>
+            
+            <form id="contact-form" action="https://formspree.io/f/xkozdzod" method="POST" class="space-y-6">
+                <div>
+                    <label for="name" class="block text-navy-primary font-semibold mb-2">{{contact_label_name}}</label>
+                    <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-accent">
+                </div>
+                
+                <div>
+                    <label for="email" class="block text-navy-primary font-semibold mb-2">{{contact_label_email}}</label>
+                    <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-accent">
+                </div>
+                
+                <div>
+                    <label for="phone" class="block text-navy-primary font-semibold mb-2">{{contact_label_phone}}</label>
+                    <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-accent">
+                </div>
+                
+                <div>
+                    <label for="message" class="block text-navy-primary font-semibold mb-2">{{contact_label_message}}</label>
+                    <textarea id="message" name="message" required rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-accent"></textarea>
+                </div>
+                
+                <button type="submit" class="w-full bg-navy-primary text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-navy-deep transition-colors duration-200">
+                    {{contact_submit}}
+                </button>
+            </form>
+            
+            <div id="form-message" class="mt-6 text-center hidden"></div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-navy-deep text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-300">
+                {{footer_copyright}}
+            </p>
+            <p class="text-gray-400 mt-2 text-sm">
+                {{footer_charity}}
+            </p>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script src="/js/main.js"></script>
+</body>
+</html>

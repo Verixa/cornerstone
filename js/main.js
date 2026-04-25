@@ -54,9 +54,10 @@ if (contactForm) {
         
         const submitButton = contactForm.querySelector('button[type="submit"]');
         const originalText = submitButton.textContent;
+        const messages = window.FORM_MESSAGES || {};
         
         // Show loading state
-        submitButton.textContent = 'Sending...';
+        submitButton.textContent = messages.sending || 'Sending...';
         submitButton.disabled = true;
         
         try {
@@ -71,7 +72,7 @@ if (contactForm) {
             
             if (response.ok) {
                 // Success
-                formMessage.textContent = 'Thank you for your message! We will get back to you soon.';
+                formMessage.textContent = messages.success || 'Thank you for your message! We will get back to you soon.';
                 formMessage.className = 'mt-6 text-center p-4 bg-green-100 text-green-700 rounded-lg';
                 formMessage.classList.remove('hidden');
                 contactForm.reset();
@@ -86,7 +87,7 @@ if (contactForm) {
             }
         } catch (error) {
             // Error handling
-            formMessage.textContent = 'Oops! There was a problem submitting your form. Please try again.';
+            formMessage.textContent = messages.error || 'Oops! There was a problem submitting your form. Please try again.';
             formMessage.className = 'mt-6 text-center p-4 bg-red-100 text-red-700 rounded-lg';
             formMessage.classList.remove('hidden');
         } finally {
