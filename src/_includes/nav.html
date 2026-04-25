@@ -1,0 +1,40 @@
+<!-- Navigation Bar -->
+<nav id="navbar" class="fixed top-0 w-full bg-white shadow-md z-50 transition-all duration-300">
+    <div class="container mx-auto px-6 py-4">
+        <div class="flex items-center justify-between">
+            <!-- Logo -->
+            <a href="/" class="flex items-center">
+                <img src="/assets/logos/horizontal-1.png" alt="Cornerstone Institute of Canada" class="h-12">
+            </a>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="/#about" class="text-navy-primary hover:text-red-accent transition-colors duration-200 font-medium">{{ i18n.nav_about }}</a>
+                <a href="/#mission" class="text-navy-primary hover:text-red-accent transition-colors duration-200 font-medium">{{ i18n.nav_mission }}</a>
+                <a href="/#support" class="text-navy-primary hover:text-red-accent transition-colors duration-200 font-medium">{{ i18n.nav_support }}</a>
+                <a href="/#contact" class="text-navy-primary hover:text-red-accent transition-colors duration-200 font-medium">{{ i18n.nav_contact }}</a>
+                <a href="{{ i18n.lang_toggle_url }}" class="text-navy-primary hover:text-red-accent transition-colors duration-200 font-semibold border border-navy-primary px-3 py-1 rounded">{{ i18n.lang_toggle_label }}</a>
+                <a href="{{ i18n.donate_url }}" target="_blank" class="bg-red-accent text-white px-6 py-2 rounded-lg hover:bg-red-700 transition-colors duration-200 font-semibold">
+                    {{ i18n.nav_donate }}
+                </a>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden text-navy-primary focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden pt-4 pb-2">
+            <a href="/#about" class="block py-2 text-navy-primary hover:text-red-accent transition-colors">{{ i18n.nav_about }}</a>
+            <a href="/#mission" class="block py-2 text-navy-primary hover:text-red-accent transition-colors">{{ i18n.nav_mission }}</a>
+            <a href="/#support" class="block py-2 text-navy-primary hover:text-red-accent transition-colors">{{ i18n.nav_support }}</a>
+            <a href="/#contact" class="block py-2 text-navy-primary hover:text-red-accent transition-colors">{{ i18n.nav_contact }}</a>
+            <a href="{{ i18n.lang_toggle_url }}" class="block py-2 text-navy-primary hover:text-red-accent transition-colors font-semibold">{{ i18n.lang_toggle_label }}</a>
+            <a href="{{ i18n.donate_url }}" target="_blank" class="block mt-4 bg-red-accent text-white px-6 py-2 rounded-lg text-center hover:bg-red-700 transition-colors font-semibold">
+                {{ i18n.nav_donate }}
+            </a>
+        </div>
+    </div>
+</nav>

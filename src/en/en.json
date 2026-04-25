@@ -1,0 +1,4 @@
+{
+  "lang": "en",
+  "permalink": "/{{ page.fileSlug }}/{% if page.fileSlug != 'index' %}index.html{% endif %}"
+}

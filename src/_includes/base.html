@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="{{ i18n.html_lang }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ i18n.page_title }}</title>
+    <meta name="description" content="{{ i18n.meta_description }}">
+    <link rel="icon" href="/assets/favicon.ico" type="image/x-icon">
+
+    <!-- hreflang for SEO -->
+    <link rel="alternate" hreflang="en" href="https://cornerstoneinstitute.ca/">
+    <link rel="alternate" hreflang="fr" href="https://cornerstoneinstitute.ca/fr/">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2M961WRBJ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-B2M961WRBJ');
+    </script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="/css/styles.css">
+    
+    <!-- Tailwind Custom Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'navy-primary': '#062133',
+                        'navy-deep': '#00202e',
+                        'red-accent': '#d40000',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Form messages for JS -->
+    <script>
+        window.FORM_MESSAGES = {
+            success: "{{ i18n.form_success }}",
+            error: "{{ i18n.form_error }}",
+            sending: "{{ i18n.form_sending }}"
+        };
+    </script>
+</head>
+<body class="font-sans">
+    
+    {% include "nav.html" %}
+
+    {{ content | safe }}
+
+    {% include "footer.html" %}
+    
+    <!-- JavaScript -->
+    <script src="/js/main.js"></script>
+</body>
+</html>
