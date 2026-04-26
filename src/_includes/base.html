@@ -3,13 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ i18n.page_title }}</title>
-    <meta name="description" content="{{ i18n.meta_description }}">
+    <title>{% if page_title_key %}{{ i18n[page_title_key] }}{% else %}{{ i18n.page_title }}{% endif %}</title>
+    <meta name="description" content="{% if meta_description_key %}{{ i18n[meta_description_key] }}{% else %}{{ i18n.meta_description }}{% endif %}">
     <link rel="icon" href="/assets/favicon.ico" type="image/x-icon">
 
     <!-- hreflang for SEO -->
-    <link rel="alternate" hreflang="en" href="https://cornerstoneinstitute.ca/">
-    <link rel="alternate" hreflang="fr" href="https://cornerstoneinstitute.ca/fr/">
+    {% if lang == "fr" %}
+    <link rel="alternate" hreflang="en" href="https://cornerstoneinstitute.ca{{ page.url | replace('/fr/', '/') }}">
+    <link rel="alternate" hreflang="fr" href="https://cornerstoneinstitute.ca{{ page.url }}">
+    {% else %}
+    <link rel="alternate" hreflang="en" href="https://cornerstoneinstitute.ca{{ page.url }}">
+    <link rel="alternate" hreflang="fr" href="https://cornerstoneinstitute.ca/fr{{ page.url }}">
+    {% endif %}
     
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2M961WRBJ"></script>

@@ -1,0 +1,22 @@
+---
+layout: base.html
+page_title_key: sof_page_title
+meta_description_key: sof_page_title
+---
+
+<!-- Statement of Faith -->
+<section class="pt-32 pb-20 bg-white">
+    <div class="container mx-auto px-6 max-w-4xl">
+        <h1 class="text-4xl md:text-5xl font-bold text-navy-primary mb-8 text-center">
+            {{ i18n.sof_title }}
+        </h1>
+        <p class="text-xl text-navy-primary font-semibold mb-6">
+            {{ i18n.sof_intro }}
+        </p>
+        <ul class="space-y-4 text-gray-700 text-lg leading-relaxed list-disc pl-6">
+            {% for item in i18n.sof_items %}
+            <li>{{ item }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+</section>

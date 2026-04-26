@@ -64,5 +64,25 @@
   "form_sending": "Envoi en cours...",
 
   "footer_copyright": "&copy; 2026 Institut Cornerstone du Canada. Tous droits réservés.",
-  "footer_charity": "Organisme de bienfaisance canadien enregistré"
+  "footer_charity": "Organisme de bienfaisance canadien enregistré",
+  "footer_sof_link": "Déclaration de foi",
+
+  "sof_page_title": "Déclaration de foi - Institut Cornerstone du Canada",
+  "sof_title": "Déclaration de foi de l'Institut Cornerstone du Canada",
+  "sof_intro": "Nous croyons en :",
+  "sof_items": [
+    "Un seul Dieu, qui existe éternellement en trois Personnes également divines : le Père, le Fils et le Saint-Esprit;",
+    "la souveraineté de Dieu dans la création, la révélation, la rédemption et le jugement dernier;",
+    "l'inspiration divine, l'infaillibilité et l'inerrance des Saintes Écritures telles qu'originellement données, et leur autorité suprême en toute matière de foi et de conduite;",
+    "le péché universel et la culpabilité de la nature humaine depuis la chute, rendant l'humanité sujette à la colère et à la condamnation de Dieu;",
+    "la pleine divinité du Seigneur Jésus-Christ, le Fils de Dieu incarné; sa naissance virginale et son humanité réelle et sans péché; sa mort sur la croix, sa résurrection corporelle et son ascension à la place d'autorité suprême à la droite du Père;",
+    "la rédemption de la culpabilité, de la peine et de la puissance du péché uniquement par la mort sacrificielle, une fois pour toutes, de notre représentant et substitut, Jésus-Christ, le seul médiateur entre Dieu et l'humanité;",
+    "la justification comme acte de miséricorde imméritée de Dieu, par lequel le pécheur est pardonné de tous ses péchés et accepté comme juste aux yeux de Dieu, uniquement en raison de l'imputation de la justice du Christ, cette justification étant reçue par la foi seule;",
+    "la nécessité du Saint-Esprit pour rendre l'œuvre du Christ efficace pour le pécheur individuel, accordant la repentance envers Dieu et la foi en Jésus-Christ;",
+    "la présence intérieure du Saint-Esprit en tous ceux qui sont nés de nouveau, produisant en eux une ressemblance croissante au Christ dans leur caractère et leur comportement, et les rendant capables de témoigner dans le monde;",
+    "la création de l'homme et de la femme à l'image de Dieu, égaux en dignité et en valeur en tant que véritables porteurs de l'image de Dieu dès la conception; dont les vies sont un dépôt sacré à chérir et à protéger jusqu'à la mort naturelle; qui sont distincts en tant qu'homme et femme dans leur biologie et leur genre ainsi que dans certains rôles au sein de la famille et de l'Église;",
+    "la sainteté et l'unicité du mariage en tant qu'union d'alliance à vie entre un homme biologique et une femme biologique, et comme seul contexte approprié pour les relations sexuelles;",
+    "la seule Église universelle et sainte, qui est le Corps du Christ, et à laquelle appartiennent tous les vrais croyants; et",
+    "le retour personnel futur du Seigneur Jésus-Christ, qui jugera tous les peuples, exécutant la juste condamnation de Dieu à l'enfer sur les impénitents et accueillant les rachetés dans la gloire éternelle."
+  ]
 }
