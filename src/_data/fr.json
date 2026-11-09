@@ -5,12 +5,18 @@
 
   "nav_about": "À propos",
   "nav_mission": "Mission",
+  "nav_summit": "Sommet 2027",
   "nav_support": "Soutenir",
   "nav_contact": "Contact",
   "nav_donate": "Faire un don",
   "donate_url": "https://www.canadahelps.org/fr/charities/cornerstone-institute-of-canada/",
   "lang_toggle_url": "/",
   "lang_toggle_label": "EN",
+
+  "summit_label": "Annonce du Sommet sur la liberté religieuse",
+  "summit_title": "La Bible est-elle un discours haineux? · Sommet sur la liberté religieuse 2027",
+  "summit_date_location": "6 février 2027 · Ottawa + En ligne",
+  "summit_register": "S’inscrire",
 
   "hero_title": "Défendre la liberté religieuse au Canada",
   "hero_subtitle": "Équiper les chrétiens. Interpeller les élus. Sensibiliser le public.",

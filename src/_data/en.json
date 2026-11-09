@@ -5,12 +5,18 @@
 
   "nav_about": "About",
   "nav_mission": "Mission",
+  "nav_summit": "Summit 2027",
   "nav_support": "Support",
   "nav_contact": "Contact",
   "nav_donate": "Donate Now",
   "donate_url": "https://www.canadahelps.org/en/charities/cornerstone-institute-of-canada/",
   "lang_toggle_url": "/fr/",
   "lang_toggle_label": "FR",
+
+  "summit_label": "Freedom Summit announcement",
+  "summit_title": "Is the Bible Hate Speech? · Freedom Summit 2027",
+  "summit_date_location": "February 6, 2027 · Ottawa + Online",
+  "summit_register": "Register now",
 
   "hero_title": "Defending Religious Freedom in Canada",
   "hero_subtitle": "Equipping Christians. Engaging Officials. Educating the Public.",

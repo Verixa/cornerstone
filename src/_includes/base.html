@@ -71,7 +71,11 @@
     
     {% include "nav.html" %}
 
-    {{ content | safe }}
+    <main class="site-content pt-20">
+        {% include "summit-announcement.html" %}
+
+        {{ content | safe }}
+    </main>
 
     {% include "footer.html" %}
     

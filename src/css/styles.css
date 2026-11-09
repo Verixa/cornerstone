@@ -18,3 +18,68 @@ html {
 section {
     scroll-margin-top: 5rem;
 }
+
+/* The shared main wrapper reserves space for the fixed 5rem navigation. */
+.site-content > section:first-of-type {
+    padding-top: 3rem;
+}
+
+.summit-announcement {
+    background: #f1f5f7;
+    border-bottom: 1px solid #d7e0e5;
+    color: #062133;
+}
+
+.summit-announcement-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem 1.5rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.summit-announcement-copy {
+    flex: 1 1 20rem;
+    min-width: 0;
+}
+
+.summit-announcement-title {
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.summit-announcement-details {
+    margin-top: 0.25rem;
+    color: #4c6270;
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
+
+.summit-announcement-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0.75rem 1.25rem;
+    border-radius: 0.5rem;
+    background: #d40000;
+    color: #fff;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.5;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.summit-announcement-cta:hover {
+    background: #b91c1c;
+}
+
+.summit-announcement-cta:focus-visible {
+    outline: 3px solid #062133;
+    outline-offset: 3px;
+}
