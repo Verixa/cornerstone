@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% if page_title_key %}{{ i18n[page_title_key] }}{% else %}{{ i18n.page_title }}{% endif %}</title>
     <meta name="description" content="{% if meta_description_key %}{{ i18n[meta_description_key] }}{% else %}{{ i18n.meta_description }}{% endif %}">
-    <link rel="icon" href="/assets/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 
     <!-- hreflang for SEO -->
     {% if lang == "fr" %}
@@ -71,7 +71,7 @@
     
     {% include "nav.html" %}
 
-    <main class="site-content pt-20">
+    <main class="site-content">
         {% include "summit-announcement.html" %}
 
         {{ content | safe }}
